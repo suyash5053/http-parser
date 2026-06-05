@@ -1,0 +1,10 @@
+{
+	"compilerOptions": {
+		// Environment setup & latest features
+		"module": "CommonJs",
+		"modeuleResolution": "node",
+		"target": "ES2020",
+		"esModuleInterop": true,
+		"types": ["node"]
+	}
+}
